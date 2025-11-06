@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> About Me - Aliya</title>
+  </head>
+  <body>
+    <!---This is my personal introduction page-->
+    <h1>Aliya Kamal</h1>
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>reading fictional books</li>
+      <li>Watching movies</li>
+      <li>Sketching and digital art</li>
+    </ul>
+    <h3>Goals for This Year</h3>
+    <ol>
+      <li>Master Html</li>
+      <li>Hit the gym</li>
+      <li>learn to swim</li>
+      <li>Build a personal Website</li>
+    </ol>
+    <p><b>I am passionate</b> about blending creativity with technology. My goal is to become a skilled front-end developer who can design intuitive and beautiful user experiences.</p>
+    <p><i>Outside of coding</i>, I enjoy <u>learning about human-computer interaction</u> and how design impacts behavior.</p>
+        <a href="https://youtu.be/VronettmNRI?si=Kk_v2mGYMjYeGRee" target="_blank">Check out my favorite video!</a><br><br>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Purple_flower.jpg/640px-Purple_flower.jpg" alt="Purple flower" width="300">
+
+    <h2>My Weekly Schedule</h2>
+    <table border="1">
+      <tr>
+        <th>Day</th>
+        <th>Activity</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Study HTML & CSS</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>Practice JavaScript</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Design UI mockups</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>Work on GitHub projects</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Review and reflect</td>
+      </tr>
+    </table>
+  </div>
+
+  <section>
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+      <input type="submit" value="Send">
+    </form>
+  </section>
+  </body>
+</html>
